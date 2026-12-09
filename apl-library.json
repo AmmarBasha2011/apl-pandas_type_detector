@@ -1,20 +1,20 @@
 {
-  "name": "pandas_type_detector",
-  "package": "pandas-type-detector",
-  "version": "1.0.0",
-  "title": "مكتبة pandas_type_detector — مكتبة pandas_type_detector للغة APL للغة APL",
-  "description": "مكتبة pandas_type_detector للغة APL. كلمات عربية للغة APL تلف حزمة pandas_type_detector.",
-  "entry": "pandas_type_detector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pandas-type-detector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pandas_type_detector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pandas_type_detector"
+ "name": "pandas_type_detector",
+ "package": "pandas-type-detector",
+ "version": "1.0.0",
+ "title": "مكتبة pandas_type_detector للغة APL",
+ "description": "مكتبة pandas_type_detector للغة APL. كلمات عربية للغة APL تلف حزمة pandas_type_detector.",
+ "entry": "pandas_type_detector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pandas-type-detector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pandas_type_detector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pandas_type_detector"
 }
